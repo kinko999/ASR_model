@@ -1,0 +1,56 @@
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ========== Jupyter / 编辑器 ==========
+.ipynb_checkpoints/
+*.swp
+*.swo
+*~
+.cursor/
+.Trash-*/
+.vscode/
+.idea/
+
+# ========== AutoDL 本地（可选，若需提交可删这两行）==========
+.autodl/
+
+# ========== 数据集（体积大，勿提交；README 里写下载方式）==========
+data_thchs30/
+ST-CMDS-*/
+*.tgz
+*.tar.gz
+*.zip
+*.7z
+
+# ========== 预处理输出与特征 ==========
+processed/
+*.npy
+
+# ========== 训练产物与日志 ==========
+*.pth
+*.ckpt
+*.mindir
+*.om
+*.onnx
+download.log
+*.log
+
+# ========== 列表文件（每条约 6MB+，建议忽略；若列表很小可删下面两行改提交）==========
+train_list.txt
+train_list_pinyin.txt
+
+# ========== 环境变量与密钥 ==========
+.env
+.env.*
+*.pem
